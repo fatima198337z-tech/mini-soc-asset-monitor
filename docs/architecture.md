@@ -42,7 +42,10 @@ occurred_at: وقت وقوع الحدث.
 
 message: وصف مختصر للتنبيه.
 
-4. Scope & Boundaries
+    
+##4. Scope & Boundaries
+     
+   
 مخصص للشبكات الداخلية والمختبرات التعليمية فقط.
 
 لا يقوم بجمع حزم الشبكة (Packet Sniffing) تلقائياً في v1.
