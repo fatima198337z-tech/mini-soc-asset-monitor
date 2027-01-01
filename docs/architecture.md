@@ -11,8 +11,9 @@ flowchart LR
     Client["Client / Inputs<br/>(curl, scripts, pytest)"] --> API["REST API<br/>(FastAPI: Validation & Routing)"]
     API --> DB[("Database<br/>(SQLite: assets & alerts)")]
  
-  
-  3. Core Entities
+   ```
+ ## 3. Core Entities
+ 
 Asset
 id: معرّف فريد للجهاز.
 
