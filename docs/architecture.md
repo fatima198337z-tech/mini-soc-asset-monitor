@@ -10,3 +10,38 @@
 flowchart LR
     Client["Client / Inputs<br/>(curl, scripts, pytest)"] --> API["REST API<br/>(FastAPI: Validation & Routing)"]
     API --> DB[("Database<br/>(SQLite: assets & alerts)")]
+ 
+  
+  3. Core Entities
+Asset
+id: معرّف فريد للجهاز.
+
+name: اسم الجهاز (مثال: core-router-01).
+
+ip_address: عنوان الـ IP (مثال: 192.168.1.1).
+
+asset_type: نوع الجهاز (router, server, workstation).
+
+status: حالة الجهاز (active, inactive).
+
+last_seen: تاريخ ووقت آخر فحص.
+
+Alert
+id: معرّف فريد للتنبيه.
+
+asset_id: رقم الجهاز المرتبط بالتنبيه.
+
+severity: مستوى الخطورة (low, medium, high, critical).
+
+source: مصدر التنبيه (manual أو sensor).
+
+status: حالة التنبيه (open, ack, closed).
+
+occurred_at: وقت وقوع الحدث.
+
+message: وصف مختصر للتنبيه.
+
+4. Scope & Boundaries
+مخصص للشبكات الداخلية والمختبرات التعليمية فقط.
+
+لا يقوم بجمع حزم الشبكة (Packet Sniffing) تلقائياً في v1.
